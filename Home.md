@@ -1,3 +1,11 @@
+### Pre-built binaries
+
+[Available here](https://github.com/jdavidberger/CMake/releases). Make sure to grab ones specific to the debugger branch. 
+
+### Build from source
+
+The builder is built into the cmake binary, so you just build this branch as normal -- [see here](https://cmake.org/install/) for how to do that without cmake installed. 
+
 ### Instructions for using the CMake Debugger tool 
 
 The CMake debug tool is enabled by adding the command line option '--debugger=<connection-type>', for example:
