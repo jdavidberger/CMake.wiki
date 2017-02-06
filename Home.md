@@ -12,7 +12,9 @@ The remote debugger interface starts a socket at the given port on localhost for
 
 See https://github.com/jdavidberger/CMakeDebugPlugin for a plug-in for any IntelliJ-based IDE (IntelliJ and CLion have been tested specifically) that communicates over this interface. See the README for the plugin for more info.
 
-#### `--debugger=stdin`: Command line interface for the debugger. Currently supported commands:
+#### `--debugger=stdin`: Command line interface 
+
+Currently supported commands:
     
 * `bt` - Print backtrace
 * `s[tep]` - Step over
